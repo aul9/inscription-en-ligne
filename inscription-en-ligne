@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription en ligne</title>  <!-- Google Fonts -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">  <!-- Font Awesome (icons) -->  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />  <style>
+    :root {
+      --primary: #2563eb;
+      --secondary: #0f172a;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      padding: 30px 32px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: var(--secondary);
+    }
+
+    .header p {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .field label {
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .field input {
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      font-size: 0.9rem;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .submit-btn {
+      margin-top: 10px;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), #1d4ed8);
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style></head>
+<body>  <div class="container">
+    <div class="header">
+      <h1>Inscription en ligne</h1>
+      <p>Veuillez remplir correctement le formulaire</p>
+    </div><!-- Formulaire avec envoi par email -->
+<form action="mailto:paulbossa97@gmail.com" method="post" enctype="text/plain">
+
+  <div class="field">
+    <label for="nom">Nom et Prénoms</label>
+    <input type="text" id="nom" name="Nom et Prénoms" placeholder="Ex : Paul José BOSSA" required>
+  </div>
+
+  <div class="field">
+    <label for="residence">Lieu de résidence</label>
+    <input type="text" id="residence" name="Lieu de résidence" placeholder="Ex : Cotonou" required>
+  </div>
+
+  <div class="row">
+    <div class="field">
+      <label for="dateNaissance">Date de naissance</label>
+      <input type="date" id="dateNaissance" name="Date de naissance" required>
+    </div>
+
+    <div class="field">
+      <label for="lieuNaissance">Lieu de naissance</label>
+      <input type="text" id="lieuNaissance" name="Lieu de naissance" placeholder="Ex : Porto-Novo" required>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="diplome">Diplôme obtenu</label>
+    <input type="text" id="diplome" name="Diplôme obtenu" placeholder="Ex : BAC, Licence, BTS…" required>
+  </div>
+
+  <button type="submit" class="submit-btn">
+    <i class="fa-solid fa-paper-plane"></i>
+    Envoyer l'inscription
+  </button>
+
+</form>
+
+<div class="footer-note">
+  Veillé bien vérifié vos informations avant validation !
+</div>
+
+  </div></body>
+</html>
